@@ -1,0 +1,26 @@
+This is the Section Header
+==============
+
+- I am a bulleted list
+
+1) I am an enumerated list
+
+`google <http://www.google.com>`_
+
+=====  =====  =======
+A      B      A **or** B
+=====  =====  =======
+False  False  False
+True   False  True
+False  True   True
+True   True   **True**
+=====  =====  =======
+
+.. Hey I'm a comment
+
+This is a normal text paragraph. The next paragraph is a code sample::
+   def sq(x):
+      return (x*x)
+
+
+This is a normal text paragraph again.
